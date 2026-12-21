@@ -917,6 +917,14 @@
     }
   });
 
+  document.querySelectorAll('a[href="#karya"]').forEach((link) => {
+    link.addEventListener("click", (e) => {
+      const block = document.querySelector(".tab-panels .is-active .showcase-block");
+      if (!block) return; // kalau tidak ketemu, pakai perilaku bawaan
+      e.preventDefault();
+      block.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
   /* ---------------------------------------------------------
      5. Filter Showcase Design
      --------------------------------------------------------- */
