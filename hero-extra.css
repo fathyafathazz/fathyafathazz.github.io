@@ -1,0 +1,47 @@
+/* hero-extra.css: tambahan untuk hero, band freelance. Dimuat setelah responsive.css */
+
+/* ---- Baris jabatan yang berganti ---- */
+.hero-lead.hero-roles {
+  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+}
+.role-rotator {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  vertical-align: bottom;
+  height: 1.3em;
+  font-family: "Instrument Serif", "Playfair Display", serif;
+  font-style: italic;
+  font-size: 1.1em;
+  color: #912743;
+}
+.role-word {
+  display: inline-block;
+  white-space: nowrap;
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.35s ease;
+}
+.role-word.is-out { transform: translateY(-110%); opacity: 0; }
+.role-word.is-pre { transform: translateY(110%); opacity: 0; transition: none; }
+.hero-lead.hero-sub { margin-top: 0; }
+
+/* ---- Band freelance sebelum kontak ---- */
+.bento.freelance {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  flex-wrap: wrap;
+}
+.freelance-text { flex: 1 1 380px; min-width: 0; }
+.freelance-text h2 { margin: 0.25rem 0 0.5rem; }
+.freelance-text p { margin: 0; max-width: 56ch; }
+@media (max-width: 640px) {
+  .bento.freelance .btn { width: 100%; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .role-word { transition: none; }
+}

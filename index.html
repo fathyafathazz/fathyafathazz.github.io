@@ -18,7 +18,7 @@
     <meta property="og:type" content="website" />
     <meta
       property="og:title"
-      content="Fathya Fathimah Azzahra | System Analyst & Backend Developer"
+      content="Fathya Fathimah Azzahra | Web Developer (Full-Stack) & System Analyst"
     />
     <meta
       property="og:description"
@@ -46,6 +46,7 @@
 
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="responsive.css" />
+    <link rel="stylesheet" href="hero-extra.css" />
 
     <!-- Google tag (gtag.js) -->
     <script
@@ -94,6 +95,7 @@
           <a href="#projects">Projects</a>
           <a href="#research">Research</a>
           <a href="#experience">Experience</a>
+          <a href="services/">Services</a>
           <button type="button" class="nav-cta" data-open-contact="email">
             Contact
           </button>
@@ -113,10 +115,17 @@
             <span class="line">Thoughtfully built.</span>
             <span class="line line-2">Clearly delivered.</span>
           </h1>
-          <p class="hero-lead">
-            I'm Fathya Fathimah Azzahra, an Informatics Engineering graduate who
-builds web applications end to end, from system design and UI to
-backend, with Go, Laravel and JavaScript.
+          <p class="hero-lead hero-roles">
+            <span class="role-prefix">I'm Fathya, a</span>
+            <span
+              class="role-rotator"
+              data-roles='["Full-Stack Developer","Backend Developer","System Analyst","Frontend Developer","Freelance Web Partner"]'
+              ><span class="role-word">Full-Stack Developer</span></span
+            >
+          </p>
+          <p class="hero-lead hero-sub">
+            I build web applications end to end, from system design and UI to
+            backend, with Go, Laravel and JavaScript.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">
@@ -166,13 +175,12 @@ backend, with Go, Laravel and JavaScript.
 
         <section id="about" class="bento about-me reveal">
           <h3 class="card-label">About me</h3>
-          <h2 class="name">Hi, I'm Fathya Fathimah Azzahra.</h2>
+          <h2 class="name">From messy process to working system.</h2>
           <p>
-            D4 Informatics Engineering graduate (ULBI, GPA 3.80) who enjoys the
-            space between business needs and working systems. Through
-            internships at Perum DAMRI and Museum Geologi I mapped processes
-            with BPMN, designed DFD, ERD and UI/UX prototypes, and wrote
-            technical documentation. I build web applications end to end: Go and MongoDB or Laravel on the backend, and the interface with HTML, CSS and JavaScript.
+            I like the space between what a business needs and a system that
+            works. After internships at Perum DAMRI and Museum Geologi (BPMN,
+            DFD, ERD, UI/UX), I now build web apps end to end with Go, MongoDB,
+            Laravel and JavaScript.
           </p>
         </section>
 
@@ -194,9 +202,9 @@ backend, with Go, Laravel and JavaScript.
               <span>GitHub</span>
             </a>
           </div>
-          <a href="#projects" class="explore-pill">
-            <span>Explore projects</span>
-            <i class="ph ph-arrow-down" aria-hidden="true"></i>
+          <a href="services/" class="explore-pill">
+            <span>Freelance services</span>
+            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
           </a>
         </section>
       </div>
@@ -367,8 +375,8 @@ backend, with Go, Laravel and JavaScript.
         <span class="kicker">Fullstack · Live</span>
         <h3>LogicCoffee</h3>
         <p>
-          Coffee shop web app with a WhatsApp-based login, built with Go,
-          MongoDB and vanilla JavaScript.
+          Coffee shop web app with Google sign-in, built with Go, MongoDB and
+          vanilla JavaScript.
         </p>
         <ul class="chips">
           <li>Go</li>
@@ -569,6 +577,12 @@ backend, with Go, Laravel and JavaScript.
                   Developed front-end components with Tailwind CSS and
                   CodeIgniter 4.
                 </li>
+                <li>
+  Part of the Industry-Invited Research Downstreaming Program (Hilirisasi
+  Riset Ajakan Industri, Kemendiktisaintek RI) with Perum DAMRI, and
+  received the Outstanding Student Award in Technology Research
+  Collaboration from ULBI's D4 Informatics Engineering Program, 2025.
+</li>
               </ul>
             </div>
           </div>
@@ -623,7 +637,7 @@ backend, with Go, Laravel and JavaScript.
               <strong>Ruang Garis, Kids Fashion</strong>
               <span>Online Shop &amp; Operations Administrator · Cimahi</span>
             </span>
-            <span class="exp-date">Apr 2026 – Present</span>
+            <span class="exp-date">Apr 2026 – Dec 2026</span>
             <span class="exp-icon"
               ><i class="ph ph-plus" aria-hidden="true"></i
             ></span>
@@ -632,7 +646,7 @@ backend, with Go, Laravel and JavaScript.
             <div class="exp-inner">
               <ul>
                 <li>
-                  Reconcile Shopee Ads and TikTok GMV Max dashboard data with
+                  Reconciled Shopee Ads and TikTok GMV Max dashboard data with
                   actual orders to correct over-reported results within a
                   limited budget.
                 </li>
@@ -641,8 +655,8 @@ backend, with Go, Laravel and JavaScript.
                   discounts and net revenue after marketplace fees.
                 </li>
                 <li>
-                  Prepare 32 delivery notes and 5 invoices monthly for garment
-                  contract manufacturing orders, and support quality control.
+                  Prepared 32 delivery notes and 5 invoices monthly for garment
+                  contract manufacturing orders, and supported quality control.
                 </li>
                 <li>
                   Processed the owner's PT Perorangan incorporation through AHU
@@ -828,14 +842,6 @@ backend, with Go, Laravel and JavaScript.
         >
           <h3 class="card-label">Leadership &amp; activities</h3>
           <ul class="lead-list">
-            <button
-              type="button"
-              class="link-btn ach-action"
-              data-modal="tpl-moments"
-            >
-              View photos
-              <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
-            </button>
             <li>
               <span class="lead-icon"
                 ><i class="ph ph-users-three" aria-hidden="true"></i
@@ -863,10 +869,34 @@ backend, with Go, Laravel and JavaScript.
 </div>
             </li>
           </ul>
+            <button
+              type="button"
+              class="link-btn ach-action"
+              data-modal="tpl-moments"
+            >
+              View photos
+              <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+            </button>
         </section>
       </div>
 
       <!-- ================= CONTENT + CONTACT ================= -->
+      <section class="bento freelance reveal" aria-labelledby="freelance-title">
+        <div class="freelance-text">
+          <span class="eyebrow">Freelance</span>
+          <h2 id="freelance-title">Need a website for your business?</h2>
+          <p>
+            I'm open to full-time roles and freelance projects. Websites, slide
+            decks and online-store support for small businesses, with clear
+            prices upfront.
+          </p>
+        </div>
+        <a href="services/" class="btn btn-primary">
+          See services &amp; pricing
+          <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </a>
+      </section>
+
       <section class="bento writing reveal" aria-label="Tutorials and writing">
         <h3 class="card-label">Tutorials &amp; writing</h3>
         <a
@@ -1190,15 +1220,15 @@ backend, with Go, Laravel and JavaScript.
       <p class="modal-kicker">Fullstack Developer · Live</p>
       <h2 class="modal-title">LogicCoffee, Coffee Shop Web App</h2>
       <p class="modal-lead">
-        A coffee shop website with a WhatsApp-based login system, built and
-        deployed end to end.
+        A coffee shop website with Google sign-in, built and deployed end to
+        end.
       </p>
       <ul class="modal-list">
         <li>
           Built the backend with Go and MongoDB and the front end with vanilla
           JavaScript.
         </li>
-        <li>Implemented a WhatsApp-based login integration.</li>
+        <li>Implemented Google OAuth sign-in. A WhatsApp-based login was also built; it is paused while the third-party API key is renewed.</li>
         <li>Deployed the site and keep it live.</li>
       </ul>
       <ul class="chips">
@@ -1364,7 +1394,7 @@ backend, with Go, Laravel and JavaScript.
               aria-label="Lihat sertifikat HKI User Manual DHCIP halaman 1"
             >
               <img
-                src="img/dhcip modul 1.png"
+                src="img/dhcip modul 1.jpg"
                 alt="Sertifikat HKI User Manual DHCIP, halaman 1"
                 loading="lazy"
               />
@@ -1481,10 +1511,9 @@ backend, with Go, Laravel and JavaScript.
     </figcaption>
   </figure>
 </div>
-        </figure>
-        <!-- salin satu blok <figure> lagi untuk tiap foto tambahan -->
-      </div>
+      <!-- salin satu blok <figure> lagi untuk tiap foto tambahan -->
     </template>
     <script src="script.js" defer></script>
+    <script src="hero-extra.js" defer></script>
   </body>
 </html>
