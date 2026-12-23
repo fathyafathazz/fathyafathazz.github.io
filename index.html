@@ -38,21 +38,31 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
     <link
       rel="stylesheet"
       href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet"
+      />
+      <link
+        rel="stylesheet"
+        href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"
+      />
+    </noscript>
 
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="responsive.css" />
     <link rel="stylesheet" href="hero-extra.css" />
 
-    <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-7CKH7DJDQ2"
-    ></script>
+    <!-- Google tag (gtag.js) deferred until after load -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
@@ -60,6 +70,14 @@
       }
       gtag("js", new Date());
       gtag("config", "G-7CKH7DJDQ2");
+      window.addEventListener("load", function () {
+        setTimeout(function () {
+          var s = document.createElement("script");
+          s.async = true;
+          s.src = "https://www.googletagmanager.com/gtag/js?id=G-7CKH7DJDQ2";
+          document.head.appendChild(s);
+        }, 50);
+      });
     </script>
   </head>
 
@@ -78,7 +96,7 @@
       </a>
 
       <div class="nav-center" aria-hidden="true">
-        <img src="img/icon.png" alt="" class="nav-icon" />
+        <img src="img/icon.png" alt="" class="nav-icon" width="50" height="50" decoding="async" />
       </div>
 
       <nav class="nav-right" aria-label="Primary">
@@ -106,7 +124,7 @@
     <main id="main" class="bento-grid">
       <!-- ================= INTRO ================= -->
       <div class="intro">
-        <section class="bento hero reveal" aria-labelledby="hero-title">
+        <section class="bento hero" aria-labelledby="hero-title">
           <p class="status-chip">
             <span class="pulse" aria-hidden="true"></span>
            Open to work · Web Developer / System Analyst
@@ -141,15 +159,19 @@
           </div>
         </section>
 
-        <section class="bento profile-card reveal" aria-label="Portrait">
+        <section class="bento profile-card" aria-label="Portrait">
           <img
             src="img/hero-image.png"
             alt="Portrait of Fathya Fathimah Azzahra"
+            width="531"
+            height="790"
+            decoding="async"
+            fetchpriority="high"
           />
         </section>
 
-        <section class="bento glance reveal" aria-labelledby="glance-title">
-          <h3 class="card-label" id="glance-title">At a glance</h3>
+        <section class="bento glance" aria-labelledby="glance-title">
+          <h2 class="card-label" id="glance-title">At a glance</h2>
           <div class="stat-grid">
             <div class="stat">
               <strong>3.80</strong>
@@ -174,8 +196,8 @@
         </section>
 
         <section id="about" class="bento about-me reveal">
-          <h3 class="card-label">About me</h3>
-          <h2 class="name">From messy process to working system.</h2>
+          <h2 class="card-label">About me</h2>
+          <h3 class="name">From messy process to working system.</h3>
           <p>
             I like the space between what a business needs and a system that
             works. After internships at Perum DAMRI and Museum Geologi (BPMN,
@@ -185,7 +207,7 @@
         </section>
 
         <section class="bento connect reveal">
-          <h3 class="card-label">Connect</h3>
+          <h2 class="card-label">Connect</h2>
           <div class="connect-grid">
             <a
               class="tile"
@@ -209,10 +231,10 @@
         </section>
       </div>
       <section class="bento tools reveal">
-        <h3 class="card-label">Tools &amp; stack</h3>
+        <h2 class="card-label">Tools &amp; stack</h2>
         <div class="tool-groups">
           <div class="tool-group">
-            <h4>Analysis &amp; design</h4>
+            <h3>Analysis &amp; design</h3>
             <ul class="chips">
               <li>BPMN (Bizagi)</li>
               <li>DFD</li>
@@ -222,7 +244,7 @@
             </ul>
           </div>
           <div class="tool-group">
-            <h4>Development</h4>
+            <h3>Development</h3>
             <ul class="chips">
               <li>Golang</li>
               <li>PHP</li>
@@ -233,7 +255,7 @@
             </ul>
           </div>
           <div class="tool-group">
-            <h4>Data &amp; databases</h4>
+            <h3>Data &amp; databases</h3>
             <ul class="chips">
               <li>SQL</li>
               <li>MySQL</li>
@@ -244,7 +266,7 @@
             </ul>
           </div>
           <div class="tool-group">
-            <h4>Tools</h4>
+            <h3>Tools</h3>
             <ul class="chips">
               <li>Git &amp; GitHub</li>
               <li>Postman</li>
@@ -265,13 +287,7 @@
         <p>Open any card for the role, what I did and the stack behind it.</p>
       </div>
 
-      <article
-        class="bento project p-7 reveal"
-        data-modal="tpl-thesis"
-        role="button"
-        tabindex="0"
-        aria-label="Open details: Resume Screening Decision Support System"
-      >
+      <article class="bento project p-7 reveal">
         <span class="project-index" aria-hidden="true">01</span>
         <span class="kicker">Thesis · ML / NLP</span>
         <h3>Resume Screening Decision Support System</h3>
@@ -285,18 +301,17 @@
           <li>Sentence-BERT</li>
           <li>Random Forest</li>
         </ul>
-        <span class="project-more"
-          >View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i
-        ></span>
+        <button
+          type="button"
+          class="project-more"
+          data-modal="tpl-thesis"
+          aria-label="Open details: Resume Screening Decision Support System"
+        >
+          View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </button>
       </article>
 
-      <article
-        class="bento project p-5 reveal"
-        data-modal="tpl-kos"
-        role="button"
-        tabindex="0"
-        aria-label="Open details: KosConnect"
-      >
+      <article class="bento project p-5 reveal">
         <span class="project-index" aria-hidden="true">02</span>
         <span class="kicker">Fullstack · Live</span>
         <h3>KosConnect</h3>
@@ -310,18 +325,17 @@
           <li>Midtrans</li>
           <li>Google OAuth</li>
         </ul>
-        <span class="project-more"
-          >View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i
-        ></span>
+        <button
+          type="button"
+          class="project-more"
+          data-modal="tpl-kos"
+          aria-label="Open details: KosConnect"
+        >
+          View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </button>
       </article>
 
-      <article
-        class="bento project p-5 reveal"
-        data-modal="tpl-dhcip"
-        role="button"
-        tabindex="0"
-        aria-label="Open details: DHCIP HR Analytics Platform"
-      >
+      <article class="bento project p-5 reveal">
         <span class="project-index" aria-hidden="true">03</span>
         <span class="kicker">Perum DAMRI · System analysis</span>
         <h3>DHCIP HR Analytics Platform</h3>
@@ -335,18 +349,17 @@
           <li>CodeIgniter 4</li>
           <li>HKI</li>
         </ul>
-        <span class="project-more"
-          >View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i
-        ></span>
+        <button
+          type="button"
+          class="project-more"
+          data-modal="tpl-dhcip"
+          aria-label="Open details: DHCIP HR Analytics Platform"
+        >
+          View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </button>
       </article>
 
-      <article
-        class="bento project p-7 reveal"
-        data-modal="tpl-museum"
-        role="button"
-        tabindex="0"
-        aria-label="Open details: Asset Damage Monitoring System design"
-      >
+      <article class="bento project p-7 reveal">
         <span class="project-index" aria-hidden="true">04</span>
         <span class="kicker">Museum Geologi · System design</span>
         <h3>Digital Monitoring System for Asset Damage</h3>
@@ -359,18 +372,17 @@
           <li>ERD</li>
           <li>UI mockups</li>
         </ul>
-        <span class="project-more"
-          >View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i
-        ></span>
+        <button
+          type="button"
+          class="project-more"
+          data-modal="tpl-museum"
+          aria-label="Open details: Asset Damage Monitoring System design"
+        >
+          View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </button>
       </article>
 
-      <article
-        class="bento project p-6 reveal"
-        data-modal="tpl-logic"
-        role="button"
-        tabindex="0"
-        aria-label="Open details: LogicCoffee"
-      >
+      <article class="bento project p-6 reveal">
         <span class="project-index" aria-hidden="true">05</span>
         <span class="kicker">Fullstack · Live</span>
         <h3>LogicCoffee</h3>
@@ -383,18 +395,17 @@
           <li>MongoDB</li>
           <li>Vanilla JS</li>
         </ul>
-        <span class="project-more"
-          >View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i
-        ></span>
+        <button
+          type="button"
+          class="project-more"
+          data-modal="tpl-logic"
+          aria-label="Open details: LogicCoffee"
+        >
+          View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </button>
       </article>
 
-      <article
-        class="bento project p-6 reveal"
-        data-modal="tpl-explora"
-        role="button"
-        tabindex="0"
-        aria-label="Open details: Trade Monitoring Platform for Explora Nusantara"
-      >
+      <article class="bento project p-6 reveal">
         <span class="project-index" aria-hidden="true">06</span>
         <span class="kicker">Freelance · Backend &amp; maintenance</span>
         <h3>Trade Monitoring Platform</h3>
@@ -407,9 +418,14 @@
           <li>Livewire</li>
           <li>MySQL</li>
         </ul>
-        <span class="project-more"
-          >View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i
-        ></span>
+        <button
+          type="button"
+          class="project-more"
+          data-modal="tpl-explora"
+          aria-label="Open details: Trade Monitoring Platform for Explora Nusantara"
+        >
+          View details <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </button>
       </article>
 
       <!-- ================= RESEARCH ================= -->
@@ -433,7 +449,12 @@
           Random Forest Based Resume Classification
         </h3>
         <p class="meta">Jurnal Sinkron · Journal article</p>
-        <a class="link-btn ach-action" data-link="pubSinkron" hidden>
+        <a
+          class="link-btn ach-action"
+          data-link="pubSinkron"
+          aria-label="Read the Sinkron journal article"
+          hidden
+        >
           Read the article
           <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
         </a>
@@ -450,7 +471,12 @@
           Integrasi Google OAuth dan Payment Gateway Midtrans dalam KosConnect
         </h3>
         <p class="meta">Jurnal Processor · Journal article</p>
-        <a class="link-btn ach-action" data-link="pubProcessor" hidden>
+        <a
+          class="link-btn ach-action"
+          data-link="pubProcessor"
+          aria-label="Read the Processor journal article"
+          hidden
+        >
           Read the article
           <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
         </a>
@@ -473,13 +499,7 @@
         </a>
       </article>
 
-      <article
-        class="bento ach a-4 is-action reveal"
-        data-modal="tpl-hki"
-        role="button"
-        tabindex="0"
-        aria-label="Open details: Registered IP rights (HKI)"
-      >
+      <article class="bento ach a-4 is-action reveal">
         <div class="ach-top">
           <span class="ach-icon"
             ><i class="ph ph-seal-check" aria-hidden="true"></i
@@ -491,9 +511,14 @@
           DHCIP Software · DHCIP User Manual · Export Transaction Innovation
           Module for MSMEs
         </p>
-        <span class="link-btn ach-action"
-          >See details <i class="ph ph-arrow-up-right" aria-hidden="true"></i
-        ></span>
+        <button
+          type="button"
+          class="link-btn ach-action"
+          data-modal="tpl-hki"
+          aria-label="Open details: Registered IP rights (HKI)"
+        >
+          See details <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </button>
       </article>
 
       <article class="bento ach a-4 reveal">
@@ -510,13 +535,7 @@
 </p>
       </article>
 
-      <article
-        class="bento ach a-4 is-action reveal"
-        data-modal="tpl-certs"
-        role="button"
-        tabindex="0"
-        aria-label="Open the certificates gallery"
-      >
+      <article class="bento ach a-4 is-action reveal">
         <div class="ach-top">
           <span class="ach-icon"
             ><i class="ph ph-certificate" aria-hidden="true"></i
@@ -525,9 +544,14 @@
         </div>
         <h3>Certificates &amp; documents</h3>
         <p class="meta">Award and HKI documents in one place.</p>
-        <span class="link-btn ach-action"
-          >Open gallery <i class="ph ph-arrow-up-right" aria-hidden="true"></i
-        ></span>
+        <button
+          type="button"
+          class="link-btn ach-action"
+          data-modal="tpl-certs"
+          aria-label="Open the certificates gallery"
+        >
+          Open gallery <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+        </button>
       </article>
 
       <!-- ================= EXPERIENCE ================= -->
@@ -815,10 +839,10 @@
 
       <div class="side-stack">
         <section class="bento edu reveal" aria-label="Education">
-          <h3 class="card-label">Education</h3>
-          <h4 class="edu-school">
+          <h2 class="card-label">Education</h2>
+          <h3 class="edu-school">
             Universitas Logistik dan Bisnis Internasional (ULBI)
-          </h4>
+          </h3>
           <p class="edu-degree">
             D4 Teknik Informatika · <strong>GPA 3.80</strong>
           </p>
@@ -840,7 +864,7 @@
           class="bento lead reveal"
           aria-label="Leadership and activities"
         >
-          <h3 class="card-label">Leadership &amp; activities</h3>
+          <h2 class="card-label">Leadership &amp; activities</h2>
           <ul class="lead-list">
             <li>
               <span class="lead-icon"
@@ -898,7 +922,7 @@
       </section>
 
       <section class="bento writing reveal" aria-label="Tutorials and writing">
-        <h3 class="card-label">Tutorials &amp; writing</h3>
+        <h2 class="card-label">Tutorials &amp; writing</h2>
         <a
           class="link-row"
           href="https://www.youtube.com/@fathyafathazz"

@@ -70,7 +70,7 @@
      --------------------------------------------------------- */
   const navbar = $(".navbar");
   const onScroll = () => navbar.classList.toggle("scrolled", window.scrollY > 8);
-  onScroll();
+  requestAnimationFrame(onScroll);
   window.addEventListener("scroll", onScroll, { passive: true });
 
   const navToggle = $(".nav-toggle");
