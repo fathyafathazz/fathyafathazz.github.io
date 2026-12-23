@@ -134,6 +134,8 @@
       "web.p1.f3": "Tombol WhatsApp atau Email langsung",
       "web.p1.f4": "Online cepat dan aman, tanpa sewa hosting tahunan",
       "web.p1.f5": "Setup dasar Google Search Console",
+      "web.p1.f5b": "Gratis domain .com tahun pertama (perpanjangan ditanggung klien)",
+      "web.p1.f5c": "Bonus dibantu daftar Google Maps jika usaha memenuhi syarat dan belum terdaftar",
       "web.p1.cta": "Ambil Promo Landing Page",
 
       "web.p2.badge": "Paling Pas untuk Bisnis & UMKM",
@@ -168,6 +170,8 @@
       "web.footnote2":
         "<strong>Di luar paket:</strong> halaman atau modul tambahan, integrasi API eksternal, dan fitur khusus (misalnya wishlist, kupon, atau multi-peran yang kompleks) dihitung sebagai add-on dengan estimasi biaya terpisah.",
       "web.customCta": "Diskusi Sistem Kustom",
+      "web.promoQueueNote":
+        "Promo berlaku untuk DP yang masuk sampai 31 Desember 2026. Waktu pengerjaan dihitung setelah bahan lengkap dan mengikuti antrean.",
       "web.showcaseTitle": "Karya yang Telah Dikerjakan",
 
       "web.c0.tag": "Katalog & CMS · PHP & MySQL · Live",
@@ -494,6 +498,8 @@
       "web.p1.f3": "Direct WhatsApp or Email button",
       "web.p1.f4": "Fast, secure deployment with no yearly hosting rental",
       "web.p1.f5": "Basic Google Search Console setup",
+      "web.p1.f5b": "Free .com domain for the first year (renewal covered by client)",
+      "web.p1.f5c": "Bonus Google Maps listing assistance if eligible and not yet listed",
       "web.p1.cta": "Get the Landing Page Promo",
 
       "web.p2.badge": "Best Fit for Businesses & SMEs",
@@ -527,6 +533,8 @@
       "web.footnote2":
         "<strong>Outside the package:</strong> extra pages or modules, external API integrations, and special features (such as wishlists, coupons, or complex multi-role access) are add-ons with a separate quote.",
       "web.customCta": "Discuss Custom System",
+      "web.promoQueueNote":
+        "Promo applies to deposits received by December 31, 2026. Turnaround starts once all materials are complete and follows the queue.",
       "web.showcaseTitle": "Web Case Studies & Work",
 
       "web.c0.tag": "Catalog & CMS · PHP & MySQL · Live",
